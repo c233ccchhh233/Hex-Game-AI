@@ -1,0 +1,13 @@
+.vs/
+VS/
+x64/
+X64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog/
+*.lastbuildstate
+*.vcxproj.user
